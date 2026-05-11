@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+box-sizing: border-box;
+scrollbar-width: smooth;
+font-family: "Poppins", serif;
+}
+body {
+    background-color: rgb(0, 0, 0);
+}
+.header-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.navigation ul{
+display: flex;
+list-style-type: none;
+gap: 2rem;
+}
+.navigation a {
+    text-decoration: none;
+    color: aliceblue;
+}
+.navigation a:hover {
+    text-decoration: none;
+    color: #f5fab2;
+}
+
+.hr {
+    opacity: 10%;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+
+.herosub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.name {
+    font-size: 3rem;
+    color: aliceblue;
+}
+.title {
+    font-size: 4rem;
+    color: #f5fab2;
+}
+.herobtns {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.hirme {
+    background-color: #f5fab2;
+    color: #000000;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+.cv {
+    background-color:#000000;
+    color: #f5fab2;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    backdrop-filter: blur(4px);
+}
+
+.aboutme {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+    gap: 10rem;
+}
+.textcontainer {
+    display: flex;
+    flex-direction: column;
+}
+.texttitle {
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+.aboutname {
+    color: #f5fab2;
+}
+.aboutmepar {
+    text-align: justify;
+    color: #ffffff
+}
+.works {
+    padding: 10rem 10rem;
+    margin: 5rem 0rem;
+}
+.workscontainer {
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+align-items: center;
+margin: 5rem auto;
+max-width: 1200px;
+}
+
+.projecttitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+.works ul {
+    flex-wrap: wrap;
+    gap: 15px;
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.works li {
+    border-radius: 16px;
+    background-color: #000000;
+    backdrop-filter: blur(4px);
+    padding: 1rem 4rem;
+}
+.works li img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+.works li :hover {
+    transform: scale(1.5);
+}
+.contactcontainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.contacttitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    gap: 5px;
+    font-size: 2rem;
+}
+.contacttitle span {
+    color: rgb(240, 228, 122);
+}
+.contactinfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.contactinfo a {
+    text-decoration: none;
+    color: #f5fab2;
+}
+.contactinfo a :hover {
+    text-decoration: none;
+    color: #f5fab2;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+    gap: 20rem;
+}
+.contactcontainer {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-around;
+gap: 2rem;
+margin: 2rem auto;
+max-width: 1200px;
+}
+.contacttitle {
+display: flex;
+align-items: center;
+gap: 5px;
+font-size: 2rem;
+}
+
+.contact {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 20rem;
+}
+
+.contact h3, .contact a {
+    color: #ffffff;
+    text-decoration: none;
+
+}
+.emailandphone {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 5px;
+}
+.socialmedia {
+display: flex;
+align-items: center;
+gap: 1rem;
+}
+.socialmedia a {
+    display: flex;
+    justify-content: center;
+    border-radius: 50px;
+    background-color: #000000;
+    backdrop-filter: blur(4px);
+    padding: 0.5rem;
+}
+.socialmedia a img {
+    width: 24px;
+    height: 24px;
+   
+}
+footer {
+     color: #ffffff;
+     padding: 2rem;
+        text-align: center;
+}
+@media (max-width: 1023px) {
+   header {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+   }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 2rem;
+    }
+    .heroimge {
+        width: 100%;
+     
+    }
+    .name {
+        font-size: 2rem;
+    }
+
+    .aboutme {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 2rem;
+    }
+    .textcontainer {
+        align-items: center;
+        margin: 0rem 5rem;
+        gap: 1rem;
+    }
+    .aboutname {
+        font-size: 2rem;
+    }
+    .light {
+        width: 1060px;
+    }
+    .aboutmeimg {
+        width: 60px;
+    }
+    .works {
+        padding: 0%;
+    }
+    .workscontainer {
+       padding: 5rem 0rem;
+        gap: 3rem;
+    }
+    .projecttitle {
+       margin-left: 1rem;
+    }
+    .works ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .contactcontainer {
+       margin: 10rem 5rem;
+       gap: 1rem;
+    }
+    .contact {
+        flex-direction: column;
+        gap: 1rem;
+        margin-right: 0;
+    }
+}
